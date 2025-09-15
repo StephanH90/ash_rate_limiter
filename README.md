@@ -15,6 +15,15 @@ Uses the excellent [hammer](https://hex.pm/packages/hammer) to provide rate limi
 
 ## Installation
 
+### With Igniter
+
+You can install `ash_rate_limiter` using igniter. For example:
+```sh
+mix igniter.install ash_rate_limiter
+```
+
+### Manually
+
 Add `ash_rate_limiter` to your list of dependencies in `mix.exs`:
 
 ```elixir
